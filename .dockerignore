@@ -1,0 +1,22 @@
+# 빌드 결과물 (컨테이너 안에서 새로 빌드하므로 제외)
+build/
+.gradle/
+out/
+
+# IDE 설정
+.idea/
+*.iml
+.vscode/
+
+# Git, OS 파일
+.git/
+.gitignore
+.DS_Store
+
+# 비밀 정보
+.env
+*.pem
+
+# Docker 관련 파일 자체
+Dockerfile
+.dockerignore

@@ -1,0 +1,11 @@
+INSERT INTO articles (title, content, created_at, updated_at) VALUES
+('게시글 제목 1', '게시글 내용 1', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 2', '게시글 내용 2', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 3', '게시글 내용 3', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 4', '게시글 내용 4', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 5', '게시글 내용 5', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 6', '게시글 내용 6', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 7', '게시글 내용 7', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 8', '게시글 내용 8', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 9', '게시글 내용 9', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP),
+('게시글 제목 10', '게시글 내용 10', CURRENT_TIMESTAMP, CURRENT_TIMESTAMP);

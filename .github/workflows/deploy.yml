@@ -1,0 +1,14 @@
+name: Github Actions 테스트
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  my-deploy-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Hello World 찍기 # Step에 이름 붙이는 기능
+        run: echo "Hello World" # 실행시킬 명령어
