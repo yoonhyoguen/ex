@@ -12,3 +12,6 @@ jobs:
     steps:
       - name: Hello World 찍기 # Step에 이름 붙이는 기능
         run: echo "Hello World" # 실행시킬 명령어
+
+      - name: 명령어 실행
+        run: echo "Good Morning"
