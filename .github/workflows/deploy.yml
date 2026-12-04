@@ -15,3 +15,14 @@ jobs:
 
       - name: 명령어 실행
         run: echo "Good Morning"
+
+      - name: Github Actions 자체에 저장되어 있는 변수 사용해보기
+        run: |
+          echo $GITHUB_SHA
+          echo $GITHUB_REPOSITORY
+          echo "3. 워크플로우를 실행한 사람: $GITHUB_ACTOR"
+          echo "4. 현재 실행 중인 브랜치: $GITHUB_REF_NAME"
+          echo "5. 이 워크플로우의 실행 번호(몇 번째 빌드?): $GITHUB_RUN_NUMBER"
+          echo "6. 워크플로우를 유발한 이벤트: $GITHUB_EVENT_NAME"
+          echo "7. 현재 액션이 돌아가는 OS: $RUNNER_OS"
+          echo "8. 가상 환경의 기본 작업 경로: $GITHUB_WORKSPACE"
