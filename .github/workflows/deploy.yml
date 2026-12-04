@@ -31,6 +31,6 @@ jobs:
         env:
           DB_PASSWORD: ${{secrets.DB_PASSWORD}}
           API_KEY: ${{secrets.API_KEY}}
-        run:
+        run: |
           echo "DB_PASSWORD: $DB_PASSWORD"
           echo "API_KEY: $API_KEY"
