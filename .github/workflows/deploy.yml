@@ -26,3 +26,11 @@ jobs:
           echo "6. 워크플로우를 유발한 이벤트: $GITHUB_EVENT_NAME"
           echo "7. 현재 액션이 돌아가는 OS: $RUNNER_OS"
           echo "8. 가상 환경의 기본 작업 경로: $GITHUB_WORKSPACE"
+
+      - name: github secrets
+        env:
+          DB_PASSWORD: ${{secrets.DB_PASSWORD}}
+          API_KEY: ${{secrets.API_KEY}}
+        run:
+          echo "DB_PASSWORD: $DB_PASSWORD"
+          echo "API_KEY: $API_KEY"
